@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="t d">
   <title id="t">Camilo Hikage</title>
-  <desc id="d">Desenvolvedor Full Stack sênior e arquiteto de integrações em São Paulo. APIs e pagamentos, sites premium com WebGL, rumo à engenharia de IA.</desc>
+  <desc id="d">Camilo Hikage, São Paulo. Integration Architect, Software Architect, Software Engineer.</desc>
 
   <defs>
     <clipPath id="frame"><rect width="1200" height="400" rx="28"/></clipPath>
@@ -38,10 +38,9 @@
     .fade { animation: fade 1.2s ease-out .5s both; }
     .draw { stroke-dasharray: 1072; animation: draw 1.6s cubic-bezier(.6,0,.2,1) .35s both; }
     .dot { transform-box: fill-box; transform-origin: center; animation: pulse 2.4s ease-in-out infinite; }
-    .role { animation: cycle 16s ease-in-out infinite; }
+    .role { animation: cycle 12s ease-in-out infinite; }
     .r2 { animation-delay: 4s; }
     .r3 { animation-delay: 8s; }
-    .r4 { animation-delay: 12s; }
 
     @keyframes drift1 { from { transform: translate(0,0) scale(1); } to { transform: translate(-140px,60px) scale(1.25); } }
     @keyframes drift2 { from { transform: translate(0,0) scale(1.1); } to { transform: translate(160px,-50px) scale(.9); } }
@@ -52,8 +51,8 @@
     @keyframes pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.9); opacity: .25; } }
     @keyframes cycle {
       0% { opacity: 0; transform: translateY(12px); }
-      4%, 21% { opacity: 1; transform: translateY(0); }
-      25%, 100% { opacity: 0; transform: translateY(-12px); }
+      5%, 28% { opacity: 1; transform: translateY(0); }
+      33.33%, 100% { opacity: 0; transform: translateY(-12px); }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -86,12 +85,11 @@
     <line class="draw" x1="64" y1="282" x2="1136" y2="282" stroke="url(#rule)" stroke-width="1.5"/>
 
     <g class="mono">
-      <text class="role first r1" x="64" y="334">→ Arquiteto de integrações</text>
-      <text class="role r2" x="64" y="334">→ APIs e pagamentos em escala</text>
-      <text class="role r3" x="64" y="334">→ Sites premium com WebGL</text>
-      <text class="role r4" x="64" y="334">→ Rumo à engenharia de IA</text>
+      <text class="role first r1" x="64" y="334">→ Integration Architect</text>
+      <text class="role r2" x="64" y="334">→ Software Architect</text>
+      <text class="role r3" x="64" y="334">→ Software Engineer</text>
     </g>
 
-    <text class="mono cap fade" x="1136" y="332" text-anchor="end">PHP  ·  APIGEE  ·  AWS  ·  NEXT.JS</text>
+    <text class="mono cap fade" x="1136" y="332" text-anchor="end">PHP  ·  LARAVEL  ·  APIGEE  ·  AWS</text>
   </g>
 </svg>
