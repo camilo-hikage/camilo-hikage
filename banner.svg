@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="t d">
+  <title id="t">Camilo Hikage</title>
+  <desc id="d">Desenvolvedor Full Stack sênior e arquiteto de integrações em São Paulo. APIs e pagamentos, sites premium com WebGL, rumo à engenharia de IA.</desc>
+
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="400" rx="28"/></clipPath>
+    <clipPath id="line1"><rect x="40" y="110" width="1120" height="150"/></clipPath>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7"/>
+      <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.55 0"/>
+    </filter>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f4eee3"/>
+      <stop offset="0.55" stop-color="#f4eee3"/>
+      <stop offset="1" stop-color="#e3b76c"/>
+    </linearGradient>
+    <linearGradient id="rule" gradientUnits="userSpaceOnUse" x1="64" y1="0" x2="1136" y2="0">
+      <stop offset="0" stop-color="#e3b76c"/>
+      <stop offset="1" stop-color="#e3b76c" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .serif { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif; }
+    .cap { font-size: 15px; letter-spacing: 4px; fill: #f4eee3; fill-opacity: .62; }
+    .name { font-size: 124px; letter-spacing: -3px; fill: url(#ink); }
+    .role { font-size: 24px; fill: #e3b76c; opacity: 0; }
+    .role.first { opacity: 1; }
+
+    .blob { transform-box: fill-box; transform-origin: center; }
+    .b1 { animation: drift1 18s ease-in-out infinite alternate; }
+    .b2 { animation: drift2 22s ease-in-out infinite alternate; }
+    .b3 { animation: drift3 26s ease-in-out infinite alternate; }
+
+    .rise { animation: rise 1.3s cubic-bezier(.16,.84,.24,1) both; }
+    .fade { animation: fade 1.2s ease-out .5s both; }
+    .draw { stroke-dasharray: 1072; animation: draw 1.6s cubic-bezier(.6,0,.2,1) .35s both; }
+    .dot { transform-box: fill-box; transform-origin: center; animation: pulse 2.4s ease-in-out infinite; }
+    .role { animation: cycle 16s ease-in-out infinite; }
+    .r2 { animation-delay: 4s; }
+    .r3 { animation-delay: 8s; }
+    .r4 { animation-delay: 12s; }
+
+    @keyframes drift1 { from { transform: translate(0,0) scale(1); } to { transform: translate(-140px,60px) scale(1.25); } }
+    @keyframes drift2 { from { transform: translate(0,0) scale(1.1); } to { transform: translate(160px,-50px) scale(.9); } }
+    @keyframes drift3 { from { transform: translate(0,0); } to { transform: translate(-90px,-70px) scale(1.2); } }
+    @keyframes rise { from { transform: translateY(150px); } to { transform: translateY(0); } }
+    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes draw { from { stroke-dashoffset: 1072; } to { stroke-dashoffset: 0; } }
+    @keyframes pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.9); opacity: .25; } }
+    @keyframes cycle {
+      0% { opacity: 0; transform: translateY(12px); }
+      4%, 21% { opacity: 1; transform: translateY(0); }
+      25%, 100% { opacity: 0; transform: translateY(-12px); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .blob, .rise, .fade, .draw, .dot, .role { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="400" fill="#0c0c10"/>
+
+    <g filter="url(#blur)">
+      <circle class="blob b1" cx="1010" cy="70" r="190" fill="#c58f3c" fill-opacity=".55"/>
+      <circle class="blob b2" cx="760" cy="420" r="210" fill="#a4442c" fill-opacity=".45"/>
+      <circle class="blob b3" cx="180" cy="380" r="200" fill="#1f3157" fill-opacity=".7"/>
+    </g>
+
+    <rect width="1200" height="400" filter="url(#grain)" opacity=".13"/>
+
+    <g class="fade">
+      <text class="mono cap" x="64" y="76">SÃO PAULO, BR  ·  EM TI DESDE 1994</text>
+      <circle class="dot" cx="1130" cy="71" r="5" fill="#e3b76c"/>
+      <circle cx="1130" cy="71" r="5" fill="#e3b76c"/>
+      <text class="mono cap" x="1108" y="76" text-anchor="end">ABERTO A PROPOSTAS</text>
+    </g>
+
+    <g clip-path="url(#line1)">
+      <text class="serif name rise" x="58" y="232">Camilo <tspan font-style="italic">Hikage</tspan></text>
+    </g>
+
+    <line class="draw" x1="64" y1="282" x2="1136" y2="282" stroke="url(#rule)" stroke-width="1.5"/>
+
+    <g class="mono">
+      <text class="role first r1" x="64" y="334">→ Arquiteto de integrações</text>
+      <text class="role r2" x="64" y="334">→ APIs e pagamentos em escala</text>
+      <text class="role r3" x="64" y="334">→ Sites premium com WebGL</text>
+      <text class="role r4" x="64" y="334">→ Rumo à engenharia de IA</text>
+    </g>
+
+    <text class="mono cap fade" x="1136" y="332" text-anchor="end">PHP  ·  APIGEE  ·  AWS  ·  NEXT.JS</text>
+  </g>
+</svg>
