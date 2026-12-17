@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 276" width="590" height="276" role="img" aria-label="Pargo Fish Bar: Signature drinks and seafood in Ubatuba. Single page with a palette drawn from the logo."><title>Pargo Fish Bar: Signature drinks and seafood in Ubatuba. Single page with a palette drawn from the logo.</title><style>
+.s{font-family:ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#E6EAEE}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#7D8894}
+.d{fill:#7D8894}.a{fill:#F2A93B}.v{fill:#5FB3A8}
+.fluxo{stroke-dasharray:6 14;animation:f 2.4s linear infinite}
+.pulso{animation:p 2.4s ease-in-out infinite}
+@keyframes f{to{stroke-dashoffset:-40}}
+@keyframes p{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.fluxo,.pulso{animation:none}}
+</style><rect x="6.5" y="6.5" width="577.0" height="263.0" rx="16" fill="#101418" stroke="#232A31"/><text class="m" x="558" y="52" font-size="16" text-anchor="end" fill="#3A444E">05</text><rect x="32" y="34" width="28" height="3" fill="#5FB3A8"/><text class="s" x="32" y="82" font-size="30" font-weight="700">Pargo Fish Bar</text><text class="s d" x="32" y="120" font-size="19">Signature drinks and seafood in Ubatuba. Single</text><text class="s d" x="32" y="147" font-size="19">page with a palette drawn from the logo.</text><text class="m" x="32" y="210" font-size="15">HTML · CSS · JavaScript</text><line x1="32" y1="226" x2="558" y2="226" stroke="#232A31"/><circle class="pulso" cx="37" cy="247" r="5" fill="#5FB3A8"/><text class="m" x="52" y="252" font-size="15" fill="#5FB3A8">pargo-fish-bar.vercel.app</text><text class="s" x="558" y="254" font-size="20" text-anchor="end">↗</text></svg>
