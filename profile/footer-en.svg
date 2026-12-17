@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="Let&#x27;s talk."><title>Let&#x27;s talk.</title><style>
+.s{font-family:ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#E6EAEE}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#7D8894}
+.d{fill:#7D8894}.a{fill:#F2A93B}.v{fill:#5FB3A8}
+.fluxo{stroke-dasharray:6 14;animation:f 2.4s linear infinite}
+.pulso{animation:p 2.4s ease-in-out infinite}
+@keyframes f{to{stroke-dashoffset:-40}}
+@keyframes p{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.fluxo,.pulso{animation:none}}
+</style><rect x="0.5" y="0.5" width="1199.0" height="119.0" rx="16" fill="#101418" stroke="#232A31"/><defs><pattern id="g12001200" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#3A444E" opacity=".55"/></pattern></defs><rect x="0" y="12" width="1188" height="96" fill="url(#g12001200)"/><rect x="40" y="30" width="700" height="60" fill="#101418"/><text class="s" x="48" y="70" font-size="30" font-weight="700">Let&#x27;s talk.</text><rect x="760" y="40" width="400" height="40" fill="#101418"/><text class="m" x="1152" y="68" font-size="17" text-anchor="end">camilo.hikage@outlook.com</text></svg>

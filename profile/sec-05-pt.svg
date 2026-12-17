@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" width="1200" height="84" role="img" aria-label="05 / Código e privados"><title>05 / Código e privados</title><style>
+.s{font-family:ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#E6EAEE}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#7D8894}
+.d{fill:#7D8894}.a{fill:#F2A93B}.v{fill:#5FB3A8}
+.fluxo{stroke-dasharray:6 14;animation:f 2.4s linear infinite}
+.pulso{animation:p 2.4s ease-in-out infinite}
+@keyframes f{to{stroke-dashoffset:-40}}
+@keyframes p{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.fluxo,.pulso{animation:none}}
+</style><text class="m a" x="4" y="62" font-size="22" letter-spacing="2">05</text><text class="m" x="52" y="62" font-size="22" letter-spacing="2" fill="#7D8894">/ CÓDIGO E PRIVADOS</text><line x1="344" y1="55" x2="1196" y2="55" stroke="#232A31"/></svg>

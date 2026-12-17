@@ -1,110 +1,85 @@
-<p align="center">
-  <img src="./banner.svg" alt="Camilo Hikage: Full Stack sênior e arquiteto de integrações, São Paulo" width="100%">
+<p align="right"><a href="#english">English version</a></p>
+
+<img src="./profile/header-pt.svg" alt="Camilo Hikage: software engineer e arquiteto de software, São Paulo" width="100%">
+
+<img src="./profile/sec-01-pt.svg" alt="01 / Sobre" width="100%">
+<img src="./profile/sobre-pt.svg" alt="Sobre: em TI desde 1994, PHP, APIs de pagamento e front de alto padrão" width="100%">
+
+<img src="./profile/sec-02-pt.svg" alt="02 / Case" width="100%">
+<a href="https://guiadetransportadora.com.br"><img src="./profile/case-guia-pt.svg" alt="Case Guia de Transportadora: diretório e cotador de frete rodoviário, no ar" width="100%"></a>
+
+<img src="./profile/sec-03-pt.svg" alt="03 / Novos" width="100%">
+<p>
+<a href="https://aurora-residence-ebon.vercel.app"><img src="./profile/card-aurora-pt.svg" alt="Aurora Residence: Experiência imobiliária de alto padrão: planta interativa e apartamento 3D sincronizados, gerados do mesmo modelo." width="49%"></a>
+<a href="https://ipe-transplante.vercel.app"><img src="./profile/card-ipe-pt.svg" alt="Ipê: Ficha de transplante do ipê com árvore 3D, raízes em raio-x e história guiada pela rolagem. Modelo de 214 MB entregue em 15,5 MB." width="49%"></a>
 </p>
 
-<p align="center">
-  💼 <a href="https://www.linkedin.com/in/camilo-hikage">LinkedIn</a> ·
-  📸 <a href="https://www.instagram.com/camilohikage">Instagram</a> ·
-  ✉️ <a href="mailto:camilo.hikage@outlook.com">E-mail</a> ·
-  🌎 <a href="#english">English version</a>
+<img src="./profile/sec-04-pt.svg" alt="04 / No ar" width="100%">
+<p>
+<a href="https://florabar.vercel.app"><img src="./profile/card-florabar-pt.svg" alt="Flora Bar: Speakeasy nos Jardins, São Paulo. Visual editorial com parallax, menu e carta de vinhos." width="49%"></a>
+<a href="https://avaliacoes-seven.vercel.app"><img src="./profile/card-tiobar-pt.svg" alt="Tio Bar e Restaurante: Site estático com ISR. Cardápio e avaliações do Google chegam de APIs externas, sem backend próprio." width="49%"></a>
+<a href="https://pargo-fish-bar.vercel.app"><img src="./profile/card-pargo-pt.svg" alt="Pargo Fish Bar: Drinks autorais e cozinha marítima em Ubatuba. Página única com a paleta tirada do logo." width="49%"></a>
+<a href="https://monoquilha.vercel.app"><img src="./profile/card-monoquilha-pt.svg" alt="Monoquilha Bar n&#x27; Brunch: Brunch e coquetelaria na orla do Itaguá, Ubatuba. Dois temas visuais que trocam sem recarregar." width="49%"></a>
+<a href="https://app-cron.vercel.app"><img src="./profile/card-app-cron-pt.svg" alt="app-cron: Cronômetro e timer em PWA, com fundos animados em shaders WebGL e Three.js. Funciona offline." width="49%"></a>
+<a href="https://camilo-hikage.github.io/portfolio/"><img src="./profile/card-portfolio-pt.svg" alt="Portfólio: Página única com hero em parallax de mouse e cena que vai do dia à noite conforme o scroll." width="49%"></a>
 </p>
 
-## 👋 Oi, eu sou o Camilo
+<img src="./profile/sec-05-pt.svg" alt="05 / Código e privados" width="100%">
+<p>
+<a href="https://github.com/camilo-hikage/habitos"><img src="./profile/card-habitos-pt.svg" alt="Hábitos: Rastreador de hábitos com a lógica de streak isolada e testada. Um processo Node serve API e front." width="49%"></a>
+<img src="./profile/card-tms-pt.svg" alt="TMS para transportadora: Sistema de gestão em produção em um cliente: migração para PHP 8, cotação e chamados com resposta por LLM." width="49%">
+<img src="./profile/card-checklist-api-pt.svg" alt="checklist-api: API de checklists de fatoração e publicação de APIs, com SQLite nativo do Node, sem dependência nativa." width="49%">
+</p>
 
-**Software Engineer · Software Architect** 🧑‍💻
+<img src="./profile/sec-06-pt.svg" alt="06 / Stack" width="100%">
+<img src="./profile/stack-pt.svg" alt="Stack por área: backend, APIs, dados, front, qualidade e entrega" width="100%">
 
-Desenvolvedor Full Stack sênior e arquiteto de integrações, em TI desde 1994. PHP como base 🐘, APIs e pagamentos como especialidade 💳, front de alto padrão como ofício paralelo ✨
-
-## 🚚 Case: Guia de Transportadora
-
-🌐 **[guiadetransportadora.com.br](https://guiadetransportadora.com.br)**
-
-Diretório e cotador de frete rodoviário de carga. O embarcador encontra transportadoras por rota, cidade ou estado, vê o preço na tela e fecha o pedido. A transportadora reivindica o perfil, publica a tabela e recebe pedidos. No ar desde nov/2026, no lugar de um site WordPress.
-
-Construí sozinho, com agentes de IA no fluxo de desenvolvimento 🤖
-
-**🧱 Produto e arquitetura**
-
-- 🏛️ Monólito Laravel 13 + PHP 8.5 organizado por domínio: cotação, diretório, pedidos, assinaturas e SEO programático
-- 🖥️ Público em Blade (SEO e Core Web Vitals), área logada em React 19 + Inertia 3 + TypeScript
-- 🔎 PostgreSQL 18 + PostGIS com busca por semelhança (pg_trgm + unaccent), sem motor de busca externo
-- 🧭 SEO programático com regra de indexação contra conteúdo raso, sitemap dinâmico paginado e IndexNow
-- 🔁 Migração do WordPress com 301 direto em todas as URLs antigas, sem cadeia, validada por teste
-- 🧮 Motor de cotação portado de um TMS legado (PHP procedural e MySQL) para um domínio isolado e testado
-- 🔌 Assinatura recorrente (Asaas), e-mail transacional (Resend), rotas de caminhão (OpenRouteService) e piso mínimo da ANTT
-
-**🔬 Engenharia**
-
-- ✅ Cerca de 1.400 casos de teste em Pest contra Postgres real, mais Vitest, Playwright + axe ponta a ponta e monitor diário em produção
-- 🧹 PHPStan nível 7, Pint, Rector e checagem de tipos no CI
-- ⚙️ Pipeline próprio de custo zero: cada branch testada a cada commit, migrations em cópia do banco e diff de SEO e acessibilidade contra a main antes de juntar
-- 🚀 Mais de 800 commits e 108 releases em 5 semanas de projeto
-
-## 🛠️ O que eu faço
-
-🔌 **Arquitetura e integração de APIs**
-Mais de 5 anos no Hub de Pagamentos da Claro Brasil (via Sysmap) desenhando e sustentando APIs no Apigee: OAuth 2.0 na borda, JWT entre gateway e backends, contrato único para vários gateways de pagamento, mensageria com AWS SNS/SQS (idempotência por ID de transação, retry com DLQ), tokenização de cartão no padrão PCI e mascaramento de dados para LGPD.
-
-🏗️ **Backend e produto**
-Antes disso, 5 anos como arquiteto de software e full stack no app da Ultragaz (LPX), integrado a ERP/SAP em nuvem. E-commerce em Magento na Oppa Design.
-
-🎨 **Sites institucionais de alto padrão**
-Projetos autorais para bares, restaurantes e marcas: tipografia editorial, animação de scroll, WebGL e shaders. Nada de template.
-
-🤖 **Engenharia de IA**
-Em transição de carreira para IA Engineer. O Guia de Transportadora foi construído com agentes de código no fluxo, incluindo um agente de revisão de SEO obrigatório em toda mudança de URL, title ou meta.
-
-## 🧰 Stack
-
-| Área | Tecnologias |
-| --- | --- |
-| 🧠 Competências | Software Engineering, Software Architecture, API Design, System Integration |
-| ⚙️ Backend | PHP, Laravel, Node.js, TypeScript, Java |
-| 🔌 APIs e integração | Apigee, REST, SOAP, OAuth 2.0, JWT, AWS SNS/SQS |
-| 🗄️ Dados | PostgreSQL, PostGIS, MySQL, Redis, Valkey, DynamoDB |
-| 🎨 Front | React, Inertia, Next.js, Tailwind, GSAP, Three.js, WebGL |
-| 🧪 Qualidade | Pest, Playwright, PHPStan, Vitest, Cucumber |
-| 🚀 Entrega | Git, Docker, GitHub Actions, CI/CD |
-
-## 🌟 Projetos em destaque
-
-| Projeto | O que é | Stack |
-| --- | --- | --- |
-| 🚚 [Guia de Transportadora](https://guiadetransportadora.com.br) | Diretório e cotador de frete rodoviário, em produção | Laravel 13, PostgreSQL, React 19 (código privado) |
-| ⏱️ [app-cron](https://github.com/camilo-hikage/app-cron) | Cronômetro PWA com fundos animados em shaders | HTML, WebGL, Three.js |
-| 🍷 [florabar](https://github.com/camilo-hikage/florabar) | Site do Flora Bar (Jardins, SP), visual editorial com menu e carta de vinhos | HTML, CSS |
-| 🍽️ [avaliacoes](https://github.com/camilo-hikage/avaliacoes) | Site do Tio Bar e Restaurante, estático com ISR, cardápio e avaliações via APIs externas | Next.js 15, TypeScript |
-| 🐟 [pargo-fish-bar](https://github.com/camilo-hikage/pargo-fish-bar) | Site do Pargo Fish Bar (Ubatuba, SP) | HTML, CSS |
-| ✅ [habitos](https://github.com/camilo-hikage/habitos) | Rastreador de hábitos com lógica de streak testada | Node.js, TypeScript, Express, SQLite |
-| 🖼️ [portfolio](https://github.com/camilo-hikage/portfolio) | Portfólio pessoal com hero em parallax | JavaScript |
-
-## 💬 Bora trocar ideia sobre
-
-- 🧭 Arquitetura de software e liderança técnica
-- 🔐 Apigee e desenho de APIs de pagamento
-- 💎 Sites institucionais premium
-
-📬 Me chama no [LinkedIn](https://www.linkedin.com/in/camilo-hikage) ou por [e-mail](mailto:camilo.hikage@outlook.com).
-
----
+<img src="./profile/sec-07-pt.svg" alt="07 / Contato" width="100%">
+<p align="center"><a href="https://www.linkedin.com/in/camilo-hikage">LinkedIn</a> · <a href="https://www.instagram.com/camilohikage">Instagram</a> · <a href="mailto:camilo.hikage@outlook.com">E-mail</a> · <a href="https://guiadetransportadora.com.br">Guia de Transportadora</a></p>
+<img src="./profile/footer-pt.svg" alt="Bora trocar ideia." width="100%">
 
 <a id="english"></a>
 
-## 🌎 English
+<details>
+<summary><b>English version</b></summary>
+<br>
 
-👋 **Senior Software Engineer and Software Architect based in São Paulo, Brazil.**
-In IT since 1994. Full stack, with PHP at the core, APIs and payments as a specialty, high-end front-end as a parallel craft.
+<img src="./profile/header-en.svg" alt="Camilo Hikage: software engineer and software architect, São Paulo" width="100%">
 
-🚚 **Case: [Guia de Transportadora](https://guiadetransportadora.com.br).** A road freight directory and quoting platform for Brazil, live since Nov 2026, replacing a WordPress site. Built solo with AI coding agents in the workflow. Laravel 13 + PHP 8.5 domain-organized monolith, PostgreSQL 18 + PostGIS, Blade for public pages and React 19 + Inertia for the logged-in area. Programmatic SEO with indexing rules against thin content, around 1,400 Pest test cases against a real Postgres, Playwright + axe end to end, PHPStan level 7, and a zero-cost custom pipeline. 800+ commits and 108 releases in 5 weeks.
+<img src="./profile/sec-01-en.svg" alt="01 / About" width="100%">
+<img src="./profile/sobre-en.svg" alt="About: in IT since 1994, PHP, payment APIs and high-end front end" width="100%">
 
-🔌 **API architecture and integration.** 5+ years on Claro Brasil's Payments Hub (through Sysmap), designing and maintaining APIs on Apigee: OAuth 2.0 at the edge, JWT between gateway and backends, a single contract across multiple payment gateways, AWS SNS/SQS messaging (idempotency by transaction ID, retries with DLQ), PCI card tokenization and data masking for LGPD.
+<img src="./profile/sec-02-en.svg" alt="02 / Case" width="100%">
+<a href="https://guiadetransportadora.com.br"><img src="./profile/case-guia-en.svg" alt="Case Guia de Transportadora: road freight directory and quoting platform, live" width="100%"></a>
 
-🏗️ **Backend and product.** Before that, 5 years as software architect and full stack developer on the Ultragaz app (LPX), integrated with cloud ERP/SAP. Magento e-commerce at Oppa Design.
+<img src="./profile/sec-03-en.svg" alt="03 / New" width="100%">
+<p>
+<a href="https://aurora-residence-ebon.vercel.app"><img src="./profile/card-aurora-en.svg" alt="Aurora Residence: High-end real estate experience: interactive floor plan and 3D apartment in sync, generated from one model." width="49%"></a>
+<a href="https://ipe-transplante.vercel.app"><img src="./profile/card-ipe-en.svg" alt="Ipê: Ipê tree transplant sheet with a 3D tree, X-ray roots and a scroll-driven story. A 214 MB model shipped at 15.5 MB." width="49%"></a>
+</p>
 
-🎨 **Premium institutional websites.** Custom work for bars, restaurants and brands: editorial typography, scroll animation, WebGL and shaders. No templates.
+<img src="./profile/sec-04-en.svg" alt="04 / Live" width="100%">
+<p>
+<a href="https://florabar.vercel.app"><img src="./profile/card-florabar-en.svg" alt="Flora Bar: Speakeasy in Jardins, São Paulo. Editorial look with parallax, food menu and wine list." width="49%"></a>
+<a href="https://avaliacoes-seven.vercel.app"><img src="./profile/card-tiobar-en.svg" alt="Tio Bar e Restaurante: Static site with ISR. Menu and Google reviews come from external APIs, no backend of its own." width="49%"></a>
+<a href="https://pargo-fish-bar.vercel.app"><img src="./profile/card-pargo-en.svg" alt="Pargo Fish Bar: Signature drinks and seafood in Ubatuba. Single page with a palette drawn from the logo." width="49%"></a>
+<a href="https://monoquilha.vercel.app"><img src="./profile/card-monoquilha-en.svg" alt="Monoquilha Bar n&#x27; Brunch: Brunch and cocktails on the Itaguá waterfront, Ubatuba. Two visual themes that switch with no reload." width="49%"></a>
+<a href="https://app-cron.vercel.app"><img src="./profile/card-app-cron-en.svg" alt="app-cron: Stopwatch and timer PWA with animated WebGL shader and Three.js backgrounds. Works offline." width="49%"></a>
+<a href="https://camilo-hikage.github.io/portfolio/"><img src="./profile/card-portfolio-en.svg" alt="Portfólio: Single page with a mouse parallax hero and a scene that goes from day to night as you scroll." width="49%"></a>
+</p>
 
-🤖 **AI engineering.** Moving my career toward AI Engineering. Guia de Transportadora was built with coding agents in the workflow, including a mandatory SEO review agent on every URL, title or meta change.
+<img src="./profile/sec-05-en.svg" alt="05 / Code and private work" width="100%">
+<p>
+<a href="https://github.com/camilo-hikage/habitos"><img src="./profile/card-habitos-en.svg" alt="Hábitos: Habit tracker with streak logic isolated and tested. One Node process serves API and front end." width="49%"></a>
+<img src="./profile/card-tms-en.svg" alt="TMS para transportadora: Management system live at a client: PHP 8 migration, freight quoting and tickets answered by an LLM." width="49%">
+<img src="./profile/card-checklist-api-en.svg" alt="checklist-api: API for refactoring and release checklists of other APIs, on Node&#x27;s native SQLite, no native deps." width="49%">
+</p>
 
-💬 **Let's talk about:** software architecture and technical leadership, Apigee and payment API design, premium websites.
+<img src="./profile/sec-06-en.svg" alt="06 / Stack" width="100%">
+<img src="./profile/stack-en.svg" alt="Stack by area: backend, APIs, data, front end, quality and delivery" width="100%">
 
-💼 [LinkedIn](https://www.linkedin.com/in/camilo-hikage) · 📸 [Instagram](https://www.instagram.com/camilohikage) · ✉️ [Email](mailto:camilo.hikage@outlook.com)
+<img src="./profile/sec-07-en.svg" alt="07 / Contact" width="100%">
+<p align="center"><a href="https://www.linkedin.com/in/camilo-hikage">LinkedIn</a> · <a href="https://www.instagram.com/camilohikage">Instagram</a> · <a href="mailto:camilo.hikage@outlook.com">E-mail</a> · <a href="https://guiadetransportadora.com.br">Guia de Transportadora</a></p>
+<img src="./profile/footer-en.svg" alt="Let&#x27;s talk." width="100%">
+
+</details>

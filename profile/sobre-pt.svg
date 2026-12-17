@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Sobre: em TI desde 1994, PHP, APIs de pagamento e front de alto padrão"><title>Sobre: em TI desde 1994, PHP, APIs de pagamento e front de alto padrão</title><style>
+.s{font-family:ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#E6EAEE}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#7D8894}
+.d{fill:#7D8894}.a{fill:#F2A93B}.v{fill:#5FB3A8}
+.fluxo{stroke-dasharray:6 14;animation:f 2.4s linear infinite}
+.pulso{animation:p 2.4s ease-in-out infinite}
+@keyframes f{to{stroke-dashoffset:-40}}
+@keyframes p{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.fluxo,.pulso{animation:none}}
+</style><rect x="0.5" y="0.5" width="1199.0" height="279.0" rx="16" fill="#101418" stroke="#232A31"/><text class="s" x="48" y="82" font-size="28" font-weight="600">Em TI desde 1994.</text><text class="s d" x="48" y="122" font-size="23" font-weight="400">PHP como base, APIs e pagamentos como especialidade,</text><text class="s d" x="48" y="162" font-size="23" font-weight="400">front de alto padrão como ofício paralelo.</text><text class="s d" x="48" y="202" font-size="23" font-weight="400">Hoje levo agentes de IA para dentro do fluxo de</text><text class="s d" x="48" y="242" font-size="23" font-weight="400">desenvolvimento, a caminho de IA Engineer.</text><line x1="716" y1="36" x2="716" y2="244" stroke="#232A31"/><text class="s" x="760" y="96" font-size="40" font-weight="700">30+</text><text class="m" x="760" y="124" font-size="16">anos em TI</text><text class="s" x="975" y="96" font-size="40" font-weight="700">5+</text><text class="m" x="975" y="124" font-size="16">anos em pagamentos</text><text class="s" x="760" y="196" font-size="40" font-weight="700">1.400</text><text class="m" x="760" y="224" font-size="16">testes no Guia</text><text class="s" x="975" y="196" font-size="40" font-weight="700">108</text><text class="m" x="975" y="224" font-size="16">releases em 5 semanas</text></svg>
